@@ -6,6 +6,6 @@ debug
 foo.*
 *.log
 data
-lazyvim.json
-lazy-lock.json
+# lazyvim.json  -> tracked on purpose: records which LazyVim extras are enabled
+# lazy-lock.json -> tracked on purpose: pins exact plugin commits for reproducible installs
 pack
